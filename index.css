@@ -1,0 +1,350 @@
+/* 000000 - black
+FFFFFF - white
+F8F5E9 - main
+0199B4 - linkdin blue
+1E1E1E - black
+F44336-red */
+
+
+body{
+    font-family: "Comfortaa", sans-serif;
+}
+
+.heading
+{
+    width: fit-content;
+    margin: 0px;
+    text-decoration: underline;
+}
+
+.navbar
+{
+    background:#F8F5E9 ;
+}
+
+p
+{
+    margin: 0px;
+}
+
+#HeroSection
+{
+    width: 100% ;
+    height: 100vh;
+    background:#F8F5E9 ;
+    border-bottom-left-radius: 35px;
+    border-bottom-right-radius: 35px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.HeroSectionContant
+{
+
+    width: fit-content;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.myimageSquare
+{
+    border-radius: 30px;
+    height: 200px;
+    width: 200px;
+    border: 4px white solid;
+}
+
+
+.HeroSectionContant
+{
+    font-weight: 600;
+    font-size: large;
+}
+
+.focus-text
+{
+font-weight: 800;
+    font-size: 25px;
+}
+
+.heroButtons
+{
+    background-color: black;
+    color: white;
+    padding: 3px 12px;
+}
+
+
+#aboutMeSection 
+{
+  display: flex;
+  justify-content: space-between;
+  width: 85%;
+  margin: auto;
+  padding: 40px;
+  gap: 50px;
+
+}
+
+.aboutp1 img{
+  border-radius: 10px;
+
+}
+
+.aboutp2 
+{
+  max-width: auto;
+
+}
+
+
+#skillsSection {
+    width: 85%;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+
+}
+
+
+.skillsDiv {
+    box-shadow: 4px 4px 4px 4px rgba(0,0,0,0.25);
+    border-radius: 10px;
+    background-color: white;
+    max-width: 1200px;
+    display: flex;
+    min-height: 100px;
+}
+
+.skillsDiv .p1
+{
+    width: 25%;
+    background: #F8F5E9;
+    text-align: center;
+    font-size: 25px;
+    font-weight: 700;
+}
+
+.skillsDiv .p2
+{
+    width: 75%;
+    font-size: 20px;
+}
+
+.skillsList
+{
+    display: flex;
+    list-style-type: none;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+#projectSection
+{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.project
+{
+    width: 85%;
+    display: flex;
+    margin: auto;
+    padding: 20px;
+    box-shadow: 0px 0px 10px rgba(0,0,0,0.25);
+    border-radius: 15px;
+}
+
+.project .p1 img
+{
+    border-radius:15px;
+    flex-wrap: wrap;
+}
+
+.project .p1
+{
+    width: 50%;
+    text-align: center;
+}
+
+.project .p2
+{
+    width: 50%;
+}
+
+.githubbutton
+{
+    background: black;
+    color: white;
+    padding: 0px;
+    font-size: 15px;
+}
+
+.demobutton
+{
+    background:#F8F5E9;
+    padding: 2px;
+    font-size: 15px;
+    font-weight: 500;
+}
+
+#contectSection
+{
+    width: 95%;
+    margin: auto;
+    height:100%;
+    border-radius: 10px;
+    background-color: #F8F5E9;
+    padding: 10px;
+
+}
+
+.ContactDivOne
+{
+    background: #F44336 ;
+    width: 50%;
+    color: white;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 9px;
+    border-radius: 10px;
+}
+
+.ContactDivOne:hover
+{
+    cursor: pointer;
+}
+
+.ContactDivTwo
+{
+    background:#0199B4 ;
+    width: 50%;
+    color: white;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 9px;
+    border-radius: 10px;
+}
+
+.ContactDivTwo:hover
+{
+    cursor: pointer;
+}
+
+.contectbuttons
+{
+    margin-top: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+}
+
+footer
+{
+    background-color: black;
+    padding: 10px;
+    color: white;
+    text-align: center;
+    margin-top: 75px;
+}
+
+
+
+@media only screen and (max-width: 768px) {
+    .navbar
+    {
+        width: 100%;
+    }
+    #aboutMeSection 
+     {
+        flex-direction: column;
+        display: flex;
+        justify-content: space-between;
+        width: 85%;
+        margin: auto;
+        padding: 40px;
+        gap: 50px;
+
+    }
+
+    .aboutp1 img{
+    max-width: 95%;
+    border-radius: 10px;
+
+    }
+
+    .aboutp2 
+    {
+    max-width: auto;
+
+    }
+
+    .skillsDiv
+    {
+        flex-direction: column;
+    }
+
+    .skillsList
+    {
+        display: flex;
+        list-style-type: none;
+        gap: 10px;
+        flex-wrap: wrap;
+        margin-top: 25px;
+    }
+
+    .skillsDiv .p1
+    {
+        width: 100%;
+        background: #F8F5E9;
+        text-align: center;
+        font-size: 25px;
+        font-weight: 700;
+    }
+
+    .skillsDiv .p2
+    {
+        width: 100%;
+        font-size: 20px;
+        flex-wrap: wrap;
+    }
+
+.project 
+{
+    flex-direction: column;
+    padding: 20px;
+}
+
+.project .p1,
+.project .p2 
+{
+    width: 100%;
+    padding: 15px 0;
+}
+
+.contectbuttons {
+    flex-direction: column;
+}
+
+
+.ContactDivOne
+{
+    width: 100%;
+}
+
+.ContactDivTwo
+{
+    width: 100%;
+}
+
+
+}
+
